@@ -1,6 +1,6 @@
-# Santander Dev Week 2023 - ETL com Python e IA
+#TOTVS - Fundamentos de Engenharia de Dados e Machine Learning
 
-Projeto desenvolvido durante a **Santander Dev Week 2023**, explorando o fluxo **ETL (Extração, Transformação e Carregamento)** com Python e IA Generativa.
+Projeto desenvolvido durante a **TOTVS - Fundamentos de Engenharia de Dados e Machine Learning**, explorando o fluxo **ETL (Extração, Transformação e Carregamento)** com Python e IA Generativa.
 
 ## Sobre o Projeto
 
