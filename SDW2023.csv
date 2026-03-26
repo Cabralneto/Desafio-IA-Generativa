@@ -1,0 +1,4 @@
+id,name,balance,account_limit,card_limit
+1,Pyterson,1500.0,500.0,1000.0
+2,Pip,350.0,500.0,1000.0
+3,Pep,4200.0,2000.0,3000.0

@@ -1,0 +1,15 @@
+# Outputs gerados pelo notebook
+sdw2023_output_*.json
+sdw2023_output_*.csv
+
+# Ambientes virtuais
+venv/
+.env/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Variaveis de ambiente
+.env
